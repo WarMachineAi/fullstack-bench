@@ -10,7 +10,7 @@
     "push-convex": "convex dev --once"
   },
   "dependencies": {
-    "@auth/core": "0.37.0",
+    "@auth/core": "0.41.3",
     "@convex-dev/auth": "^0.0.80",
     "convex": "^1.18.2",
     "next": "15.1.6",
